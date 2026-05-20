@@ -1,0 +1,6 @@
+﻿Model,Episodes,Best_Score,Last100_Avg_Score,Last100_Avg_Steps,Total_Mask_Triggers,Hit_Wall,Hit_Self,Starvation
+DQN,1000,40,18.59,174.99,0,364,635,1
+Double DQN,1000,40,19.64,176.73,0,206,793,1
+Dueling DQN,1000,40,19.7,195.01,0,257,742,1
+Dueling DDQN,1000,40,19.01,181.19,0,230,769,1
+Dueling DQN + Safe Mask,1000,117,55.81,1047.68,36096,311,542,147
